@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:21:25+08:00",
+ "updated": "2026-12-08T16:20:10+08:00",
  "timezone": "Asia/Shanghai",
  "note": "官方发布日程快照。日期时间已换算为北京时间；美国数据来源的原始口径写在 note 里。抓不到时不猜，沿用上次结果。",
  "sources": [
@@ -9,7 +9,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "ok": true,
    "count": 54,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "err": ""
   },
   {
@@ -18,7 +18,7 @@
    "url": "https://www.bls.gov/schedule/2026/home.htm",
    "ok": false,
    "count": 0,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "err": "RuntimeError: 抓不到任何数据；HTTP Error 403: Forbidden；HTTP Error 403: Forbidden"
   },
   {
@@ -27,7 +27,7 @@
    "url": "https://www.bea.gov/news/schedule",
    "ok": true,
    "count": 2,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "err": ""
   },
   {
@@ -36,7 +36,7 @@
    "url": "https://www.census.gov/economic-indicators/calendar-list.html",
    "ok": false,
    "count": 0,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "err": "RuntimeError: 页面无可用结构化日程（403 或前端渲染）"
   },
   {
@@ -45,7 +45,7 @@
    "url": "https://www.stats.gov.cn/xxgk/sjfb/fbrcb/",
    "ok": true,
    "count": 57,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "err": ""
   }
  ],
