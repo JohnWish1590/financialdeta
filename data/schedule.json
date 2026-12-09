@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:20:10+08:00",
+ "updated": "2026-12-09T15:45:59+08:00",
  "timezone": "Asia/Shanghai",
  "note": "官方发布日程快照。日期时间已换算为北京时间；美国数据来源的原始口径写在 note 里。抓不到时不猜，沿用上次结果。",
  "sources": [
@@ -9,7 +9,7 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "ok": true,
    "count": 54,
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "err": ""
   },
   {
@@ -18,7 +18,7 @@
    "url": "https://www.bls.gov/schedule/2026/home.htm",
    "ok": false,
    "count": 0,
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "err": "RuntimeError: 抓不到任何数据；HTTP Error 403: Forbidden；HTTP Error 403: Forbidden"
   },
   {
@@ -26,8 +26,8 @@
    "name": "美国经济分析局 发布日程",
    "url": "https://www.bea.gov/news/schedule",
    "ok": true,
-   "count": 2,
-   "checked": "2026-12-08",
+   "count": 1,
+   "checked": "2026-12-09",
    "err": ""
   },
   {
@@ -36,7 +36,7 @@
    "url": "https://www.census.gov/economic-indicators/calendar-list.html",
    "ok": false,
    "count": 0,
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "err": "RuntimeError: 页面无可用结构化日程（403 或前端渲染）"
   },
   {
@@ -45,7 +45,7 @@
    "url": "https://www.stats.gov.cn/xxgk/sjfb/fbrcb/",
    "ok": true,
    "count": 57,
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "err": ""
   }
  ],
@@ -205,18 +205,6 @@
    "note": "美东 12-04 08:30",
    "period": "",
    "url": "https://www.bls.gov/schedule/2026/home.htm"
-  },
-  {
-   "tid": "us-trade",
-   "name": "",
-   "d": "2026-12-08",
-   "t": "21:30",
-   "imp": "high",
-   "c": "US",
-   "src": "bea",
-   "note": "U.S. International Trade in Goods and Services, October 2026｜美东 12-08 08:30",
-   "period": "",
-   "url": "https://www.bea.gov/news/schedule"
   },
   {
    "tid": "cn-cpi",
